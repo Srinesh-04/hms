@@ -1,0 +1,79 @@
+/* ------------------------------------------------------------- */
+/* Modern Clean Sidebar                                           */
+/* ------------------------------------------------------------- */
+
+#sidebar {
+    width: 240px;
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 20px;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.05);
+    transition: all .3s ease-in-out;
+}
+
+#sidebar .navbar-title span {
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #9aa3b1;
+    padding: 12px 20px;
+    display: block;
+}
+
+/* Menu list reset */
+.main-navigation-menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Menu items */
+.main-navigation-menu li {
+    margin: 6px 10px;
+}
+
+/* Link items */
+.main-navigation-menu li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #374151;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+/* Icons */
+.main-navigation-menu li a i {
+    font-size: 20px;
+    color: #4b5563;
+    opacity: 0.9;
+}
+
+/* Hover effect */
+.main-navigation-menu li a:hover {
+    background: #f3f4f6;
+    color: #111827;
+    transform: translateX(4px);
+}
+
+/* Active state */
+.main-navigation-menu li.active a {
+    background: #e8f2ff;
+    color: #006cff;
+}
+
+.main-navigation-menu li.active i {
+    color: #006cff;
+}
+
+.sidebar-container {
+    padding-bottom: 20px;
+}

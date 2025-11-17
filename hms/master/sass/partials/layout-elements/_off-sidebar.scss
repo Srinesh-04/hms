@@ -1,0 +1,120 @@
+/* ----------------------------------------------------- */
+/* Modern Sidebar Styling */
+/* ----------------------------------------------------- */
+
+#sidebar {
+    background: #ffffff;
+    border-right: 1px solid #e6e6e6;
+    box-shadow: 2px 0 6px rgba(0,0,0,0.05);
+    padding-top: 10px;
+    transition: all 0.3s ease;
+}
+
+#sidebar nav ul li {
+    margin: 6px 8px;
+    list-style: none;
+}
+
+#sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    color: #333;
+    font-size: 15px;
+    transition: all .25s ease;
+}
+
+#sidebar nav ul li a:hover {
+    background: #f4f6fa;
+    color: #000;
+    transform: translateX(3px);
+}
+
+#sidebar i, #sidebar .menu-icon {
+    font-size: 20px !important;
+    color: #4a4a4a;
+}
+
+/* Active menu item */
+#sidebar nav ul li.active > a {
+    background: #e9f3ff;
+    color: #007bff;
+    font-weight: 600;
+}
+
+/* ----------------------------------------------------- */
+/* Modern Off-Sidebar Styling */
+/* ----------------------------------------------------- */
+
+#off-sidebar {
+    background: #fff;
+    border-left: 1px solid #ddd;
+    border-top: none;
+    box-shadow: -2px 0 6px rgba(0,0,0,0.08);
+    transition: all .3s ease !important;
+}
+
+/* Tabs modern look */
+#off-sidebar .nav-tabs.nav-justified > li > a {
+    background: #fafafa;
+    color: #555;
+    padding: 12px;
+    border-radius: 0;
+    font-size: 16px;
+}
+
+#off-sidebar .nav-tabs.nav-justified > li.active > a {
+    background: #fff;
+    border-bottom: 2px solid #007bff;
+    color: #007bff;
+}
+
+/* List items */
+#off-sidebar .media-list .media a {
+    padding: 14px;
+    border-radius: 8px;
+    transition: background .2s;
+}
+
+#off-sidebar .media-list .media a:hover {
+    background: #f7f9fc;
+}
+
+/* Avatar circle */
+#off-sidebar .media-object {
+    border-radius: 50% !important;
+}
+
+/* Message UI */
+#off-sidebar .discussion .messages p {
+    background: #f1f4f9;
+    padding: 10px 14px;
+    border-radius: 12px;
+    display: inline-block;
+    max-width: 80%;
+}
+
+/* Modern chat bar */
+#off-sidebar .message-bar {
+    background: #fff;
+    border-top: 1px solid #eee;
+    padding: 10px;
+}
+
+/* ----------------------------------------------------- */
+/* Icon / Emoji Visibility Fix */
+/* ----------------------------------------------------- */
+i, .fa, .fi, .icon, .menu-icon {
+    font-size: 20px !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* ----------------------------------------------------- */
+/* Smooth slide animation */
+/* ----------------------------------------------------- */
+.app-offsidebar-open #off-sidebar {
+    transform: translateX(0) !important;
+}
